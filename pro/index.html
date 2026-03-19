@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Confort Transport — Chauffeur Privé de Prestige</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-logo">
+        <span class="logo-icon">◆</span>
+        <span class="logo-text"
+          >Confort<span class="gold">Transport</span></span
+        >
+      </div>
+      <ul class="nav-links">
+        <li><a href="#fleet" data-i18n="nav.fleet">Notre flotte</a></li>
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#about" data-i18n="nav.about">À propos</a></li>
+        <li>
+          <a href="#testimonials" data-i18n="nav.testimonials">Avis clients</a>
+        </li>
+        <li>
+          <a href="#contact" class="btn-nav" data-i18n="nav.book">Réserver</a>
+        </li>
+      </ul>
+      <div class="nav-right">
+        <button class="lang-switcher" id="langBtn">
+          <span class="lang-flag" id="langFlag">🇬🇧</span>
+          <span class="lang-label" id="langLabel">EN</span>
+        </button>
+        <button class="burger" id="burger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-pre" data-i18n="hero.pre">
+          Transfert privé haut de gamme
+        </p>
+        <h1 class="hero-title" data-i18n="hero.title">
+          Voyagez<br /><span class="gold" data-i18n="hero.titleGold"
+            >dans un confort absolu</span
+          >
+        </h1>
+        <p class="hero-sub" data-i18n="hero.sub">
+          Chauffeur privé de prestige — aéroport, déplacements professionnels,
+          événements exceptionnels
+        </p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-gold" data-i18n="hero.cta1"
+            >Réserver un trajet</a
+          >
+          <a href="#fleet" class="btn-outline" data-i18n="hero.cta2"
+            >Notre flotte</a
+          >
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span data-i18n="hero.scroll">Défiler vers le bas</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="stats-bar">
+      <div class="stat-item">
+        <span class="stat-num gold" data-target="1200">0</span
+        ><span class="gold">+</span>
+        <span class="stat-label" data-i18n="stats.trips"
+          >Trajets effectués</span
+        >
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num gold" data-target="8">0</span
+        ><span class="gold">+</span>
+        <span class="stat-label" data-i18n="stats.years"
+          >Années d'expérience</span
+        >
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num gold" data-target="99">0</span
+        ><span class="gold">%</span>
+        <span class="stat-label" data-i18n="stats.clients"
+          >Clients satisfaits</span
+        >
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num gold" data-target="24">0</span
+        ><span class="gold">/7</span>
+        <span class="stat-label" data-i18n="stats.avail">Disponibilité</span>
+      </div>
+    </section>
+
+    <!-- FLEET -->
+    <section class="fleet" id="fleet">
+      <div class="section-header">
+        <p class="section-pre" data-i18n="fleet.pre">Notre flotte</p>
+        <h2 data-i18n="fleet.title">
+          Choisissez
+          <span class="gold" data-i18n="fleet.titleGold">votre véhicule</span>
+        </h2>
+        <p class="section-desc" data-i18n="fleet.desc">
+          Chaque véhicule de notre flotte incarne le goût irréprochable et les
+          plus hauts standards de confort
+        </p>
+      </div>
+      <div class="fleet-grid">
+        <div class="fleet-card">
+          <div class="fleet-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1563720360172-67b8f3dce741?w=800&q=80"
+              alt="Business Sedan"
+            />
+            <div class="fleet-badge" data-i18n="fleet.badge1">Affaires</div>
+          </div>
+          <div class="fleet-info">
+            <h3>Mercedes-Benz Classe E</h3>
+            <p data-i18n="fleet.desc1">
+              Idéale pour les réunions d'affaires et les transferts aéroport.
+              Intérieur cuir, Wi-Fi, vitres teintées.
+            </p>
+            <div class="fleet-features">
+              <span
+                ><i class="fas fa-user"></i>
+                <span data-i18n="fleet.pax3">jusqu'à 3 pers.</span></span
+              >
+              <span><i class="fas fa-wifi"></i> Wi-Fi</span>
+              <span
+                ><i class="fas fa-snowflake"></i>
+                <span data-i18n="fleet.clim">Climatisation</span></span
+              >
+            </div>
+            <a href="#contact" class="btn-gold-sm" data-i18n="fleet.book"
+              >Réserver</a
+            >
+          </div>
+        </div>
+
+        <div class="fleet-card featured">
+          <div class="fleet-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80"
+              alt="S-Class"
+            />
+            <div class="fleet-badge gold-badge">VIP</div>
+          </div>
+          <div class="fleet-info">
+            <h3>Mercedes-Benz Classe S</h3>
+            <p data-i18n="fleet.desc2">
+              Le summum du luxe. Sièges massants, isolation acoustique
+              Burmester, toit panoramique.
+            </p>
+            <div class="fleet-features">
+              <span
+                ><i class="fas fa-user"></i>
+                <span data-i18n="fleet.pax3">jusqu'à 3 pers.</span></span
+              >
+              <span><i class="fas fa-star"></i> VIP</span>
+              <span><i class="fas fa-music"></i> Premium</span>
+            </div>
+            <a href="#contact" class="btn-gold-sm" data-i18n="fleet.book"
+              >Réserver</a
+            >
+          </div>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800&q=80"
+              alt="Van"
+            />
+            <div class="fleet-badge" data-i18n="fleet.badge3">Groupe</div>
+          </div>
+          <div class="fleet-info">
+            <h3>Mercedes-Benz Classe V</h3>
+            <p data-i18n="fleet.desc3">
+              Monospace spacieux pour les déplacements de groupe et délégations.
+              Confort exceptionnel quelle que soit la distance.
+            </p>
+            <div class="fleet-features">
+              <span
+                ><i class="fas fa-users"></i>
+                <span data-i18n="fleet.pax7">jusqu'à 7 pers.</span></span
+              >
+              <span
+                ><i class="fas fa-briefcase"></i>
+                <span data-i18n="fleet.lug">Bagages</span></span
+              >
+              <span><i class="fas fa-wifi"></i> Wi-Fi</span>
+            </div>
+            <a href="#contact" class="btn-gold-sm" data-i18n="fleet.book"
+              >Réserver</a
+            >
+          </div>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=800&q=80"
+              alt="Electric"
+            />
+            <div class="fleet-badge eco-badge" data-i18n="fleet.badge4">
+              Éco
+            </div>
+          </div>
+          <div class="fleet-info">
+            <h3>Tesla Model S</h3>
+            <p data-i18n="fleet.desc4">
+              L'avenir est là. Zéro émission, accélération fulgurante,
+              autopilote et intérieur hi-tech.
+            </p>
+            <div class="fleet-features">
+              <span
+                ><i class="fas fa-bolt"></i>
+                <span data-i18n="fleet.elec">Électrique</span></span
+              >
+              <span><i class="fas fa-leaf"></i> Éco</span>
+              <span><i class="fas fa-robot"></i> Autopilote</span>
+            </div>
+            <a href="#contact" class="btn-gold-sm" data-i18n="fleet.book"
+              >Réserver</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="services-inner">
+        <div class="section-header light">
+          <p class="section-pre" data-i18n="services.pre">
+            Ce que nous proposons
+          </p>
+          <h2>
+            Nos
+            <span class="gold" data-i18n="services.titleGold">services</span>
+          </h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-plane-arrival"></i></div>
+            <h3 data-i18n="services.s1.title">Transfert aéroport</h3>
+            <p data-i18n="services.s1.desc">
+              Accueil avec pancarte, aide aux bagages, suivi du vol en temps
+              réel. Jamais de retard.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+            <h3 data-i18n="services.s2.title">Déplacements professionnels</h3>
+            <p data-i18n="services.s2.desc">
+              Confidentialité, ponctualité, ambiance de travail à bord. Votre
+              chauffeur personnel pour les affaires.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-ring"></i></div>
+            <h3 data-i18n="services.s3.title">Mariages &amp; événements</h3>
+            <p data-i18n="services.s3.desc">
+              Une arrivée inoubliable pour votre grand jour. Décoration du
+              véhicule, tapis rouge, séance photo.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-route"></i></div>
+            <h3 data-i18n="services.s4.title">Longues distances</h3>
+            <p data-i18n="services.s4.desc">
+              Trajets interurbains dans tout le pays avec un confort maximal.
+              Prix fixe, aucune surprise.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+            <h3 data-i18n="services.s5.title">Chauffeur personnel</h3>
+            <p data-i18n="services.s5.desc">
+              Bénéficiez d'un chauffeur attitré à la journée, à la semaine ou au
+              mois, selon vos disponibilités.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-wine-glass-alt"></i>
+            </div>
+            <h3 data-i18n="services.s6.title">Soirées &amp; loisirs</h3>
+            <p data-i18n="services.s6.desc">
+              Dîner au restaurant, théâtre, soirée privée — nous vous
+              accompagnons et vous raccompagnons à toute heure.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about-inner">
+        <div class="about-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1468818438311-4bab781ab9b8?w=800&q=80"
+            alt="Chauffeur"
+          />
+          <div class="about-accent-box">
+            <span
+              class="gold"
+              style="
+                font-size: 2.4rem;
+                font-family: &quot;Cormorant Garamond&quot;, serif;
+                font-weight: 700;
+              "
+              >8</span
+            >
+            <span
+              style="font-size: 0.85rem; letter-spacing: 2px; color: #ccc"
+              data-i18n="about.years"
+              >ANS D'EXPÉRIENCE</span
+            >
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-pre" data-i18n="about.pre">À propos</p>
+          <h2>
+            <span data-i18n="about.title">Nous ne conduisons pas,</span
+            ><br /><span class="gold" data-i18n="about.titleGold"
+              >nous prenons soin de vous</span
+            >
+          </h2>
+          <p class="about-text" data-i18n="about.text">
+            Confort Transport est bien plus qu'un service de transfert. C'est
+            une philosophie. Chaque trajet est pensé dans les moindres détails :
+            véhicule impeccable, tenue irréprochable du chauffeur, eau fraîche
+            et musique d'ambiance selon vos souhaits.
+          </p>
+          <div class="pillars">
+            <div class="pillar">
+              <span class="pillar-num">01</span>
+              <div>
+                <h4 data-i18n="about.p1.title">Ponctualité</h4>
+                <p data-i18n="about.p1.desc">
+                  Nous suivons votre vol et arrivons en avance. Votre temps est
+                  notre priorité absolue.
+                </p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">02</span>
+              <div>
+                <h4 data-i18n="about.p2.title">Discrétion</h4>
+                <p data-i18n="about.p2.desc">
+                  Confidentialité totale. Aucune conversation superflue, respect
+                  absolu de votre espace personnel.
+                </p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">03</span>
+              <div>
+                <h4 data-i18n="about.p3.title">Élégance</h4>
+                <p data-i18n="about.p3.desc">
+                  Véhicule, chauffeur, service — le tout au niveau d'un palace
+                  cinq étoiles.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+      <div class="section-header">
+        <p class="section-pre" data-i18n="testi.pre">Avis de nos clients</p>
+        <h2>
+          <span data-i18n="testi.title">Ce qu'ils disent</span>
+          <span class="gold" data-i18n="testi.titleGold">de nous</span>
+        </h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i>
+          </div>
+          <p data-i18n="testi.t1.text">
+            « J'ai réservé un transfert depuis l'aéroport de Nice. Le chauffeur
+            était là bien avant l'heure, m'a aidé avec mes bagages. Voiture
+            silencieuse et impeccable. Désormais, c'est toujours Confort
+            Transport. »
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar">AK</div>
+            <div>
+              <strong>Alexandre K.</strong>
+              <span data-i18n="testi.t1.role">PDG, Technologies Avenir</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card featured-testi">
+          <div class="testi-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i>
+          </div>
+          <p data-i18n="testi.t2.text">
+            « Je fais appel à leurs services depuis deux ans pour mes
+            déplacements professionnels. Les chauffeurs sont toujours soignés,
+            courtois et ponctuels. Je les recommande sans hésitation à tous mes
+            collègues. »
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar">MS</div>
+            <div>
+              <strong>Marina S.</strong>
+              <span data-i18n="testi.t2.role">Directrice Financière</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i>
+          </div>
+          <p data-i18n="testi.t3.text">
+            « Nous avons loué la Classe V pour notre mariage. Tout était parfait
+            : véhicule décoré, chauffeur avec gants blancs, arrivée en avance.
+            Un souvenir inoubliable ! »
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar">EV</div>
+            <div>
+              <strong>Élise V.</strong>
+              <span data-i18n="testi.t3.role">Mariée 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <div class="contact-info">
+          <p class="section-pre" data-i18n="contact.pre">Contactez-nous</p>
+          <h2>
+            <span data-i18n="contact.title">Réservez</span><br /><span
+              class="gold"
+              data-i18n="contact.titleGold"
+              >votre trajet</span
+            >
+          </h2>
+          <p data-i18n="contact.subtitle">
+            Laissez-nous votre demande — nous vous recontactons dans les 15
+            minutes pour confirmer la réservation.
+          </p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-phone gold"></i>
+              <span>+33 (0)6 00 00 00 00</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope gold"></i>
+              <span>booking@conforttransport.fr</span>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-whatsapp gold"></i>
+              <span>WhatsApp 24h/24</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock gold"></i>
+              <span data-i18n="contact.hours">Disponible 7j/7, 24h/24</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="bookingForm">
+          <div class="form-row">
+            <input
+              type="text"
+              data-i18n-placeholder="form.name"
+              placeholder="Votre nom"
+              required
+            />
+            <input
+              type="tel"
+              data-i18n-placeholder="form.phone"
+              placeholder="Numéro de téléphone"
+              required
+            />
+          </div>
+          <div class="form-row">
+            <input
+              type="text"
+              data-i18n-placeholder="form.from"
+              placeholder="Point de départ"
+              required
+            />
+            <input
+              type="text"
+              data-i18n-placeholder="form.to"
+              placeholder="Destination"
+              required
+            />
+          </div>
+          <div class="form-row">
+            <input type="date" required />
+            <input type="time" required />
+          </div>
+          <select required>
+            <option value="" disabled selected data-i18n="form.selectCar">
+              Choisissez un véhicule
+            </option>
+            <option data-i18n="form.car1">
+              Mercedes-Benz Classe E (Affaires)
+            </option>
+            <option data-i18n="form.car2">Mercedes-Benz Classe S (VIP)</option>
+            <option data-i18n="form.car3">
+              Mercedes-Benz Classe V (Groupe)
+            </option>
+            <option data-i18n="form.car4">Tesla Model S (Éco)</option>
+          </select>
+          <textarea
+            data-i18n-placeholder="form.notes"
+            placeholder="Demandes particulières (accueil avec pancarte, siège enfant, décoration...)"
+            rows="3"
+          ></textarea>
+          <button
+            type="submit"
+            class="btn-gold full-btn"
+            data-i18n="form.submit"
+          >
+            Envoyer la demande
+          </button>
+          <p class="form-note" data-i18n="form.rgpd">
+            En cliquant sur ce bouton, vous acceptez notre politique de
+            confidentialité
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-icon">◆</span>
+            <span class="logo-text"
+              >Confort<span class="gold">Transport</span></span
+            >
+          </div>
+          <p data-i18n="footer.desc">
+            Transfert premium en véhicules de classe affaires et VIP. Votre
+            chauffeur privé — toujours présent.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.nav">Navigation</h4>
+          <ul>
+            <li><a href="#fleet" data-i18n="nav.fleet">Notre flotte</a></li>
+            <li><a href="#services" data-i18n="nav.services">Services</a></li>
+            <li><a href="#about" data-i18n="nav.about">À propos</a></li>
+            <li>
+              <a href="#contact" data-i18n="footer.booking">Réservation</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="nav.services">Services</h4>
+          <ul>
+            <li>
+              <a href="#services" data-i18n="services.s1.title"
+                >Transfert aéroport</a
+              >
+            </li>
+            <li>
+              <a href="#services" data-i18n="services.s2.title"
+                >Déplacements pro</a
+              >
+            </li>
+            <li>
+              <a href="#services" data-i18n="services.s3.title"
+                >Mariages &amp; événements</a
+              >
+            </li>
+            <li>
+              <a href="#services" data-i18n="services.s5.title"
+                >Chauffeur personnel</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4 data-i18n="footer.follow">Suivez-nous</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.copy"
+          >© 2025 Confort Transport. Tous droits réservés.</span
+        >
+        <span data-i18n="footer.privacy">Politique de confidentialité</span>
+      </div>
+    </footer>
+
+    <!-- SUCCESS MODAL -->
+    <div class="modal-overlay" id="modal">
+      <div class="modal">
+        <div class="modal-icon"><i class="fas fa-check"></i></div>
+        <h3 data-i18n="modal.title">Demande reçue !</h3>
+        <p data-i18n="modal.text">
+          Nous vous contactons dans les 15 minutes pour confirmer votre
+          réservation.
+        </p>
+        <button
+          class="btn-gold"
+          data-i18n="modal.close"
+          onclick="document.getElementById('modal').classList.remove('active')"
+        >
+          Fermer
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+c:\Users\beweb\.verdent\verdent-projects\pizza2-05f4208d\pro\script.js

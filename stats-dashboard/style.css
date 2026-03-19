@@ -1,0 +1,107 @@
+/* ===== Base ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f7fa;
+  font-family: "Inter", sans-serif;
+  color: #444;
+}
+
+/* ===== Cards ===== */
+.card {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* KPI icons */
+.card i {
+  margin-bottom: 6px;
+}
+
+/* ===== Headings ===== */
+h5,
+h6 {
+  font-weight: 600;
+}
+
+/* ===== Charts ===== */
+canvas {
+  max-width: 100%;
+}
+
+/* ===== Tables ===== */
+.table th {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.table td {
+  font-size: 0.9rem;
+  vertical-align: middle;
+}
+
+/* ===== Buttons ===== */
+.btn-primary {
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* ===== Images ===== */
+.card img {
+  border-radius: 10px;
+}
+
+/* ===== Responsive tweaks ===== */
+@media (max-width: 768px) {
+  .fs-4 {
+    font-size: 1.2rem !important;
+  }
+}
+.table td {
+  vertical-align: middle;
+}
+
+.badge {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/*
+tel
+*/
+
+@media (max-width: 768px) {
+  /* KPI cards */
+
+  .card {
+    padding: 14px;
+  }
+
+  /* Hide project column */
+  table th:nth-child(2),
+  table td:nth-child(2) {
+    display: none;
+  }
+
+  /* Smaller avatars */
+  table img {
+    width: 32px;
+    height: 32px;
+  }
+
+  /* Budget align right */
+  table td:last-child {
+    text-align: right;
+    font-weight: 600;
+  }
+
+  /* Reduce font size */
+  table td,
+  table th {
+    font-size: 0.85rem;
+  }
+}

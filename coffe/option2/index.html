@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>COFFEE - Современная кофейня</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="nav-placeholder"></div>
+
+    <div id="hero-placeholder"></div>
+
+    <div id="menu-placeholder"></div>
+
+    <div id="contacts-placeholder"></div>
+
+    <footer>…</footer>
+
+    <script src="navigation.js"></script>
+
+    <script>
+      async function loadPart(id, url) {
+        document.getElementById(id).innerHTML = await fetch(url).then((r) =>
+          r.text(),
+        );
+      }
+
+      loadPart("nav-placeholder", "navigation.html");
+      loadPart("hero-placeholder", "hero.html");
+      loadPart("menu-placeholder", "menu.html");
+      loadPart("contacts-placeholder", "contacts.html");
+    </script>
+  </body>
+</html>

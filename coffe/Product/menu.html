@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore the Coffee  menu — specialty coffee, hand-brewed classics, and carefully selected premium teas."
+    />
+    <meta name="theme-color" content="#f5f2ed" />
+
+    <title>Menu — Coffee </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="navigation.js" defer></script>
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="header">
+      <div class="container nav">
+        <a href="hero.html" class="logo" aria-label="Coffee  — Home">
+          Coffee
+        </a>
+
+        <button
+          class="nav__toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+        </button>
+
+        <nav class="nav__links" aria-label="Main navigation">
+          <a href="menu.html" aria-current="page">Menu</a>
+          <a href="products.html">Shop</a>
+          <a href="contacts.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="section section--menu">
+        <div class="container">
+          <header class="section__header">
+       <h2 class="section-title">Menu</h2>
+
+    <div class="menu__grid">
+
+      <!-- Bakery -->
+      <article class="menu__category">
+        <h3 class="menu__title">Bakery</h3>
+        <ul class="menu__list">
+          <li class="menu__item">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Butter Croissant</h3>
+              <p class="menu__item-desc">слоёная французская классика с нежным сливочным вкусом.</p>
+            </div>
+            <span class="menu__item-price">$3</span>
+          </li>
+
+          <li class="menu__item">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Almond Croissant</h3>
+              <p class="menu__item-desc">круассан с миндальной начинкой и хрустящей корочкой.</p>
+            </div>
+            <span class="menu__item-price">$4</span>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Hot Coffee -->
+      <article class="menu__category">
+        <h3 class="menu__title">Hot Coffee</h3>
+        <ul class="menu__list">
+          <li class="menu__item">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Espresso</h3>
+              <p class="menu__item-desc">насыщенный и ароматный кофейный шот.</p>
+            </div>
+            <span class="menu__item-price">$3</span>
+          </li>
+
+          <li class="menu__item">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Latte</h3>
+              <p class="menu__item-desc">мягкий эспрессо с горячим молоком.</p>
+            </div>
+            <span class="menu__item-price">$5</span>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Cold Coffee -->
+      <article class="menu__category">
+        <h3 class="menu__title">Cold Coffee</h3>
+        <ul class="menu__list">
+          <li class="menu__item">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Iced Latte</h3>
+              <p class="menu__item-desc">освежающий латте со льдом.</p>
+            </div>
+            <span class="menu__item-price">$5</span>
+          </li>
+
+          <li class="menu__item">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Cold Brew</h3>
+              <p class="menu__item-desc">мягкая холодная экстракция кофе.</p>
+            </div>
+            <span class="menu__item-price">$5</span>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Tea -->
+      <article class="menu__category">
+        <h3 class="menu__title">Tea</h3>
+        <ul class="menu__list">
+          <li class="menu__item">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Green Tea</h3>
+              <p class="menu__item-desc">лёгкий и свежий с цветочными нотами.</p>
+            </div>
+            <span class="menu__item-price">$3</span>
+          </li>
+
+          <li class="menu__item">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Oolong</h3>
+              <p class="menu__item-desc">полуферментированный чай с глубиной вкуса.</p>
+            </div>
+            <span class="menu__item-price">$4</span>
+          </li>
+
+          <li class="menu__item">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Herbal Blend</h3>
+              <p class="menu__item-desc">травяной микс без кофеина.</p>
+            </div>
+            <span class="menu__item-price">$4</span>
+          </li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>&copy; 2026 Coffee </p>
+        <p class="footer__note">Slow crafted. Intentionally minimal.</p>
+      </div>
+    </footer>
+  </body>
+</html>

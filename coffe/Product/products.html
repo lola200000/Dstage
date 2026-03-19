@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Shop freshly roasted specialty coffee and carefully selected loose-leaf teas from Coffee "
+    />
+    <meta name="theme-color" content="#f5f2ed" />
+
+    <title>Shop — Coffee</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="navigation.js" defer></script>
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="header">
+      <div class="container nav">
+        <a href="hero.html" class="logo" aria-label="Coffee — Home"> Coffee </a>
+
+        <button
+          class="nav__toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+        </button>
+
+        <nav class="nav__links" aria-label="Main navigation">
+          <a href="menu.html">Menu</a>
+          <a href="products.html" aria-current="page">Shop</a>
+          <a href="contacts.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="section section--shop">
+        <div class="container">
+          <header class="section__header">
+            <h1>Shop</h1>
+            <p class="section__subtitle">
+              Freshly roasted beans and thoughtfully selected teas — packed with
+              care and shipped with intention.
+            </p>
+          </header>
+
+          <div class="products">
+            <!-- Product 1 -->
+            <article class="product">
+              <div class="product__image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+                  alt="Ethiopian Single Origin coffee beans in a ceramic bowl"
+                  loading="lazy"
+                  width="560"
+                  height="320"
+                />
+              </div>
+
+              <div class="product__content">
+                <h2 class="product__title">Ethiopian Single Origin</h2>
+
+                <p class="product__description">
+                  250g · Light roast · Washed process
+                </p>
+
+                <p class="product__notes">
+                  Notes of bergamot, stone fruit and delicate florals. Bright
+                  acidity with a clean, tea-like finish.
+                </p>
+              </div>
+
+              <div class="product__footer">
+                <span class="product__price">$18</span>
+                <button
+                  type="button"
+                  class="btn btn--outline"
+                  aria-label="Add Ethiopian Single Origin to cart"
+                >
+                  Add to cart
+                </button>
+              </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article class="product">
+              <div class="product__image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+                  alt="Premium loose leaf tea served in a minimal white cup"
+                  loading="lazy"
+                  width="560"
+                  height="320"
+                />
+              </div>
+
+              <div class="product__content">
+                <h2 class="product__title">Premium Loose Leaf Tea</h2>
+
+                <p class="product__description">Organic blend · 100g</p>
+
+                <p class="product__notes">
+                  A balanced infusion with soft herbal depth, subtle sweetness
+                  and a smooth, calming finish.
+                </p>
+              </div>
+
+              <div class="product__footer">
+                <span class="product__price">$15</span>
+                <button
+                  type="button"
+                  class="btn btn--outline"
+                  aria-label="Add Premium Loose Leaf Tea to cart"
+                >
+                  Add to cart
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>&copy; 2026 Coffee</p>
+        <p class="footer__note">Roasted in small batches. Shipped fresh.</p>
+      </div>
+    </footer>
+  </body>
+</html>
